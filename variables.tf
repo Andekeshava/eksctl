@@ -14,6 +14,6 @@ variable "aws_profile" {
 
 # ec2-user password of the joindevops AMI, used for SSH from terraform
 variable "ssh_password" {
-  type      = string
+  type    = string
   default = "DevOps321"
 }
